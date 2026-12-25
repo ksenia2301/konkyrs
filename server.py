@@ -12,7 +12,7 @@ else:
 BASE = Path(__file__).parent
 WATCHES = BASE / ("realwatches.json" if real else "demowatches.json")
 http = True
-mcp = FastMCP("Appointment Hunter", host="127.0.0.1", port=8000)
+mcp = FastMCP("Окошко", host="127.0.0.1", port=8000)
 lock = Lock()
 
 def now():
