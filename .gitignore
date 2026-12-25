@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+*.tmp
+kompanii.json
+realwatches.json
+demowatches.json
+.env
+.DS_Store
